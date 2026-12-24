@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://ws360.github.io/Technology-Lifecycle/"><img src="assets/azure-lifecycle-logo.svg" alt="Microsoft Azure Lifecycle Manager logo" width="128"></a>
+  <a href="https://technology-lifecycle.workstation360.net/"><img src="assets/azure-lifecycle-logo.svg" alt="Microsoft Azure Lifecycle Manager logo" width="128"></a>
 </p>
 
 # Technology Lifecycle
 
-**A Workstation360 project** · [Live app](https://ws360.github.io/Technology-Lifecycle/) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
+**A Workstation360 project** · [Live app](https://technology-lifecycle.workstation360.net/) · [LabTime](https://labtime.workstation360.net/) · [Linux-Flags](https://linux-flags.workstation360.net/)
 
 `azure@d'Forge:~#`
 
@@ -22,7 +22,7 @@
 
 ## Use it
 
-- **Online:** [ws360.github.io/Technology-Lifecycle](https://ws360.github.io/Technology-Lifecycle/)
+- **Online:** [technology-lifecycle.workstation360.net](https://technology-lifecycle.workstation360.net/)
 - **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
 
 ## Guides
@@ -49,4 +49,4 @@ Code is under the [MIT License](LICENSES/MIT.txt). Guides are under [CC BY-NC 4.
 
 ---
 
-© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/) · [Technology Lifecycle](https://ws360.github.io/Technology-Lifecycle/)
+© Workstation360 (WS360) · [LabTime](https://labtime.workstation360.net/) · [Linux-Flags](https://linux-flags.workstation360.net/) · [Technology Lifecycle](https://technology-lifecycle.workstation360.net/)
