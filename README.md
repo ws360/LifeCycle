@@ -1,0 +1,52 @@
+<p align="center">
+  <a href="https://ws360.github.io/LifeCycle/"><img src="assets/azure-lifecycle-logo.svg" alt="Microsoft Azure Lifecycle Manager logo" width="128"></a>
+</p>
+
+# LifeCycle
+
+**A Workstation360 project** · [Live app](https://ws360.github.io/LifeCycle/) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
+
+`azure@d'Forge:~#`
+
+**Microsoft Azure Lifecycle Manager: which Azure services are current, which are retiring, when support ends and what to move to.** A single-page web app covering more than 250 services.
+
+> **Confirm a date on Microsoft's page before you plan around it.** This is an independent project, not made or endorsed by Microsoft. Most launch and preview dates haven't been checked.
+
+## What it does
+
+- **Dashboard:** totals, the next deadlines, services by category and risk distribution.
+- **All services:** search, filter by category and sort by risk, end date or name.
+- **Service details:** status, days left, replacement, migration steps and a link to Microsoft's page.
+- **By end date and Timeline:** see what ends when, year by year.
+- **Export CSV:** download the list you're looking at.
+
+## Use it
+
+- **Online:** [ws360.github.io/LifeCycle](https://ws360.github.io/LifeCycle/)
+- **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
+
+## Guides
+
+- [Overview](docs/azure-lifecycle-overview.md)
+- [How to use it](docs/azure-lifecycle-how-to-use.md)
+- [Interactive app](docs/azure-lifecycle-app.md)
+
+## How it stays current
+
+[Check Microsoft for Azure updates](https://github.com/ws360/LifeCycle/actions/workflows/check-azure-updates.yml) reads Microsoft's Azure Updates feed every Monday at 12:17 UTC (6:17 AM Central, 7:17 AM in summer). It updates the app when Microsoft gives an exact date for a whole service, and opens an issue for anything a person should read. You can also run it by hand from the **Actions** tab.
+
+To change a service yourself, see [`azure-lifecycle/README.md`](azure-lifecycle/README.md).
+
+## Where the app is maintained
+
+The app was copied from [LabTime](https://github.com/ws360/LabTime), which still has its own copy. The two are separate: a change made in one does not reach the other, and each runs its own weekly check.
+
+This repo is published with GitHub Pages from the `main` branch, `/ (root)` folder.
+
+## License
+
+Code is under the [MIT License](LICENSES/MIT.txt). Guides are under [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt): share them with credit, not commercially. Names, logos and most images are not licensed. Details: [LICENSE.md](LICENSE.md).
+
+---
+
+© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/) · [LifeCycle](https://ws360.github.io/LifeCycle/)
