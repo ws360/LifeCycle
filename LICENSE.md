@@ -15,12 +15,12 @@ The "In short" column is a summary. The linked license texts are what apply.
 
 ## Names, logos and images
 
-The LifeCycle, LabTime and Workstation360 names and logos, including the files in `assets/`, are not covered by the licenses above. Ask before reusing them.
+The Technology Lifecycle, LabTime and Workstation360 names and logos, including the files in `assets/`, are not covered by the licenses above. Ask before reusing them.
 
 Microsoft, Azure and other product names belong to their owners. This project is not made or endorsed by Microsoft.
 
 ## How to credit a guide
 
-> "Guide title" by Workstation360, https://ws360.github.io/LifeCycle/, licensed under CC BY-NC 4.0. Say if you changed it.
+> "Guide title" by Workstation360, https://ws360.github.io/Technology-Lifecycle/, licensed under CC BY-NC 4.0. Say if you changed it.
 
 For commercial use of the guides, open an issue in this repository.

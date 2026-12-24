@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://ws360.github.io/LifeCycle/"><img src="assets/azure-lifecycle-logo.svg" alt="Microsoft Azure Lifecycle Manager logo" width="128"></a>
+  <a href="https://ws360.github.io/Technology-Lifecycle/"><img src="assets/azure-lifecycle-logo.svg" alt="Microsoft Azure Lifecycle Manager logo" width="128"></a>
 </p>
 
-# LifeCycle
+# Technology Lifecycle
 
-**A Workstation360 project** · [Live app](https://ws360.github.io/LifeCycle/) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
+**A Workstation360 project** · [Live app](https://ws360.github.io/Technology-Lifecycle/) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/)
 
 `azure@d'Forge:~#`
 
@@ -22,7 +22,7 @@
 
 ## Use it
 
-- **Online:** [ws360.github.io/LifeCycle](https://ws360.github.io/LifeCycle/)
+- **Online:** [ws360.github.io/Technology-Lifecycle](https://ws360.github.io/Technology-Lifecycle/)
 - **Offline:** download [`index.html`](index.html) and open it in a browser. Nothing to install or build.
 
 ## Guides
@@ -37,7 +37,7 @@ Every Monday at 12:17 UTC (6:17 AM Central, 7:17 AM in summer), LabTime's [weekl
 
 ## Where the app is maintained
 
-> **Edit the app in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync Azure Lifecycle Manager to LifeCycle](https://github.com/ws360/LabTime/actions/workflows/sync-lifecycle.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
+> **Edit the app in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync Azure Lifecycle Manager to Technology Lifecycle](https://github.com/ws360/LabTime/actions/workflows/sync-lifecycle.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
 
 The app's source in LabTime is `azure-lifecycle.html`, and its service list is [`azure-lifecycle/services.json`](https://github.com/ws360/LabTime/blob/main/azure-lifecycle/services.json).
 
@@ -49,4 +49,4 @@ Code is under the [MIT License](LICENSES/MIT.txt). Guides are under [CC BY-NC 4.
 
 ---
 
-© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/) · [LifeCycle](https://ws360.github.io/LifeCycle/)
+© Workstation360 (WS360) · [LabTime](https://ws360.github.io/LabTime/) · [Linux-Flags](https://ws360.github.io/Linux-Flags/) · [Technology Lifecycle](https://ws360.github.io/Technology-Lifecycle/)
