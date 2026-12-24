@@ -11,4 +11,4 @@ created: 2026-12-24T06:00:00Z
 updated: 2026-12-24T07:00:00Z
 ---
 
-Click a number to see the services behind it, or search for one. Open the [live app](https://ws360.github.io/LifeCycle/).
+Click a number to see the services behind it, or search for one. **On this page** jumps to each part of the app; open it in a new tab for the full width.
