@@ -33,13 +33,13 @@
 
 ## How it stays current
 
-[Check Microsoft for Azure updates](https://github.com/ws360/LifeCycle/actions/workflows/check-azure-updates.yml) reads Microsoft's Azure Updates feed every Monday at 12:17 UTC (6:17 AM Central, 7:17 AM in summer). It updates the app when Microsoft gives an exact date for a whole service, and opens an issue for anything a person should read. You can also run it by hand from the **Actions** tab.
-
-To change a service yourself, see [`azure-lifecycle/README.md`](azure-lifecycle/README.md).
+Every Monday at 12:17 UTC (6:17 AM Central, 7:17 AM in summer), LabTime's [weekly check](https://github.com/ws360/LabTime/actions/workflows/check-azure-updates.yml) reads Microsoft's Azure Updates feed. It updates the app when Microsoft gives an exact date for a whole service, and the update is then copied here. Notices that need a person are opened as an issue in LabTime.
 
 ## Where the app is maintained
 
-The app was copied from [LabTime](https://github.com/ws360/LabTime), which still has its own copy. The two are separate: a change made in one does not reach the other, and each runs its own weekly check.
+> **Edit the app in LabTime, not here.** `index.html` and `docs/` are synced automatically from [LabTime](https://github.com/ws360/LabTime) by its [Sync Azure Lifecycle Manager to LifeCycle](https://github.com/ws360/LabTime/actions/workflows/sync-lifecycle.yml) workflow, and changes made directly in this repo are overwritten on the next sync. This README is not synced.
+
+The app's source in LabTime is `azure-lifecycle.html`, and its service list is [`azure-lifecycle/services.json`](https://github.com/ws360/LabTime/blob/main/azure-lifecycle/services.json).
 
 This repo is published with GitHub Pages from the `main` branch, `/ (root)` folder.
 

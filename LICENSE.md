@@ -6,7 +6,7 @@ Different parts of this repository have different terms.
 
 | Part | License | In short |
 |---|---|---|
-| **Code:** `index.html` (the Microsoft Azure Lifecycle Manager app), `azure-lifecycle/` and `.github/` | [MIT](LICENSES/MIT.txt) | Use, change and share it, including commercially. Keep the copyright notice. |
+| **Code:** `index.html` (the Microsoft Azure Lifecycle Manager app) | [MIT](LICENSES/MIT.txt) | Use, change and share it, including commercially. Keep the copyright notice. |
 | **Commands and code samples inside the guides** | [MIT](LICENSES/MIT.txt) | Use them anywhere, including at work. |
 | **Guides:** the text of `docs/` and `README.md` | [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt) | Share and adapt with credit, for non-commercial purposes only. |
 | **Names, logos and other images** | Not licensed | See below. |
